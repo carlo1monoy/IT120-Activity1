@@ -3,3 +3,7 @@ MiddleName: S
 LastName: Monoy
 Age: 20
 Birthdate: Feb, 20, 2005
+Birth Place: Poblacion Jabonga Agusan Del Norte
+Religion: Roman Catholic
+Father’s Name: Bryan Monoy
+Mother’s Name: Jennepher Monoy
