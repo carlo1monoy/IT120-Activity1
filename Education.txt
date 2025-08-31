@@ -2,3 +2,5 @@ Elementary School: Jabonga Central Elementary School
 Year Graduated: 2016-2017
 High School: Jabonga National High School
 Year Graduated: 2020-2021
+College: Caraga State University Cabadbaran Campus
+Program: BS Information Technology
